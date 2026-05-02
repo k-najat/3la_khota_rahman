@@ -30,7 +30,7 @@ body {
     overflow-x: hidden;
 }
 
-video { object-fit: cover; width: 100%; height: 100vh; }
+video { object-fit: cover; width: 100%; }
 
 ::-webkit-scrollbar { width: 6px; }
 ::-webkit-scrollbar-track { background: var(--soft-bg); }
@@ -156,6 +156,7 @@ header { position: fixed; top: 0; width: 100%; z-index: 1000; }
     width: 100%; height: 100%;
     object-fit: cover;
     filter: brightness(0.35) saturate(1.2);
+    z-index: 0;
 }
 .hero-section::after {
     content: ''; position: absolute; inset: 0;
